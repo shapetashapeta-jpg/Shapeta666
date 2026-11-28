@@ -4477,13 +4477,14 @@ renderMoveHistory();
         blackRookRightMoved = false;
     }
 );
-document.getElementById("rulesToggle").addEventListener("click", function () {
-const rulesGrid =
-    document.querySelector("#chessRules .rules-grid");
+const rulesToggle = document.getElementById("rulesToggle");
+const rulesGrid = document.querySelector("#chessRules .rules-grid");
 
-rulesGrid.classList.toggle("rules-open");
-
-});
+if (rulesToggle && rulesGrid) {
+    rulesToggle.addEventListener("click", function () {
+        rulesGrid.classList.toggle("rules-open");
+    });
+}
 
 </script>
 
