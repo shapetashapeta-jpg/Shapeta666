@@ -4501,6 +4501,26 @@ rulesGrid.classList.toggle("rules-open");
     <br>
     <small>Themelues dhe krijues: Safet Neziri</small>
 </footer>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getFirestore } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
+  const firebaseConfig = {
+    apiKey: "AIzaSyDKzM58e22pHjaSAqi3Aw9nD5o6CA9kg9o",
+    authDomain: "cubreli-chess-kosova.firebaseapp.com",
+    projectId: "cubreli-chess-kosova",
+    storageBucket: "cubreli-chess-kosova.firebasestorage.app",
+    messagingSenderId: "378788854417",
+    appId: "1:378788854417:web:9a97a63e73a06aabfb1d30"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  window.firebaseApp = app;
+  window.firebaseDB = db;
+
+  console.log("CUBRELI CHESS KOSOVA - Firebase Connected!");
+</script>
 </body>
 </html>
