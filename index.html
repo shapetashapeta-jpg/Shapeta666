@@ -4504,7 +4504,19 @@ if (rulesToggle && rulesGrid) {
 </footer>
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-  import { getFirestore } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+  import {
+    getFirestore
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+  import {
+    getAuth,
+    createUserWithEmailAndPassword,
+    signInWithEmailAndPassword,
+    signOut,
+    onAuthStateChanged,
+    sendPasswordResetEmail
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
   const firebaseConfig = {
     apiKey: "AIzaSyDKzM58e22pHjaSAqi3Aw9nD5o6CA9kg9o",
@@ -4517,11 +4529,22 @@ if (rulesToggle && rulesGrid) {
 
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
+  const auth = getAuth(app);
 
   window.firebaseApp = app;
   window.firebaseDB = db;
+  window.firebaseAuth = auth;
+
+  window.firebaseAuthFunctions = {
+    createUserWithEmailAndPassword,
+    signInWithEmailAndPassword,
+    signOut,
+    onAuthStateChanged,
+    sendPasswordResetEmail
+  };
 
   console.log("CUBRELI CHESS KOSOVA - Firebase Connected!");
+  console.log("Firebase Authentication Ready!");
 </script>
 </body>
 </html>
