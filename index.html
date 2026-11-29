@@ -1464,6 +1464,33 @@ border-radius: 8px !important;
         margin: 0 auto;
     }
 }
+/* BUTONAT REGJISTRIM DHE HYRJE */
+#authButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    position: relative;
+    z-index: 10;
+}
+
+#authButtons button {
+    padding: 10px 14px;
+    border: 2px solid #D4AF37;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#authButtons button:hover {
+    background: #444;
+    border-color: #fff;
+}
 
 </style>
 </head>
@@ -1474,12 +1501,18 @@ border-radius: 8px !important;
   <img class="title-flag" src="https://flagcdn.com/w80/xk.png" alt="Flamuri i Kosovës">
 </h1>
 <div id="subtitle">Dashamirët e shahut në Kosovë, Shqipëri e më gjerë</div>
-
 <div id="clockBoardArea">
-<div id="blackClockArea">
-<div id="blackFirstMove">25</div>
-<div id="blackClock">05:00</div>
+
+<div id="authButtons">
+    <button id="registerButton">👤 REGJISTROHU</button>
+    <button id="loginButton">🔑 HYR</button>
 </div>
+
+<div id="blackClockArea">
+    <div id="blackFirstMove">25</div>
+    <div id="blackClock">05:00</div>
+</div>
+
 <div id="gameResult"></div>
 <div id="gameArea">
 <div id="playerProfilePanel">
